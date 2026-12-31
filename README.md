@@ -15,6 +15,15 @@ Projects listed here are my hobby projects that I build in my free time for fun.
 
 ## Featured Projects
 
+### <img src="https://raw.githubusercontent.com/kodzyfox/Sona/main/src-tauri/icons/64x64.png" width="22" height="22" valign="bottom" alt="" /> [Sona](https://github.com/kodzyfox/Sona) — Offline Voice Typing for macOS, Windows & Linux
+[![Rust](https://img.shields.io/badge/Rust-D34516?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white)](https://v2.tauri.app/)
+[![TinyASR](https://img.shields.io/badge/Telegram-TinyASR-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://huggingface.co/TelegramMessenger/TinyASR)
+[![Download](https://img.shields.io/badge/Download-Mac%20%26%20Windows-brightgreen?style=flat-square)](https://github.com/kodzyfox/Sona/releases/latest)
+[![Website](https://img.shields.io/badge/Website-Live%20Demo-ffb300?style=flat-square&logo=safari&logoColor=black)](https://kodzyfox.github.io/Sona/)
+
+Hold a key, speak, and release to type into the active text field. Sona runs Telegram’s TinyASR on your computer, so you can dictate offline without an account or subscription. English, Russian, and Ukrainian are included.
+
 ### <img src="https://raw.githubusercontent.com/kodzyfox/VitalsDeck/main/docs/screenshots/AppIcon.png" width="22" height="22" valign="bottom" /> [VitalsDeck](https://github.com/kodzyfox/VitalsDeck) — Cyberpunk Hardware Telemetry & Floating HUD for macOS
 [![Swift](https://img.shields.io/badge/Swift-6.0-FA7343?style=flat-square&logo=swift&logoColor=white)](https://swift.org)
 [![macOS](https://img.shields.io/badge/macOS-Native-black?style=flat-square&logo=apple&logoColor=white)](https://apple.com)
